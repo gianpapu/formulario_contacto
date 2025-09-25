@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.lista_menu{
+    display: flex;
+    gap: 25px;
+}
+
+.logo{
+    font-size: 40px;
+}
+
+.registros{
+    width: 30%;
+    background-color: rgb(25, 241, 187);
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 25px 0 25px 0;
+    border-bottom: 3px solid rgb(50, 12, 218);
+    border-left: 3px solid rgb(48, 10, 218);
+}
+
+.registros h2{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: blue;
+    text-align: center;
+    padding: 25px; /* Corregido: "25 px" → "25px" (sin espacio) */
+}
+
+.datos{
+    font-size: 20px;
+    color: blueviolet;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 15px; /* Espacio entre campos */
+}
+
+.datos input{
+    width: 100%;
+    height: 30px;
+    padding: 5px;
+    box-sizing: border-box; /* Para que el ancho incluya padding/borde */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Estilo para el contenedor del botón */
+.enviar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Estilo del botón */
+.enviar button {
+    padding: 10px 30px;
+    font-size: 18px;
+    background-color: #ca391f; /* Verde moderno */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.enviar button:hover {
+    background-color: #3bcf16; /* Verde más oscuro al pasar el mouse */
+}
